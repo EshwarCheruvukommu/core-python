@@ -1,0 +1,5 @@
+# a= input("enter num")
+# print(a)
+# a=complex(a)
+# print(type(a))
+# print(a)
