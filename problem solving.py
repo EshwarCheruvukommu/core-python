@@ -275,12 +275,54 @@
 #         break
 
                
-n = int(input("enter a number :"))
-sqr = n**0.5
-if(sqr**2 == n):
-    print(n,"is per sqr")
-else:
-    print(n,"is not per sqr")
+# n = int(input("enter a number :"))
+# sqr = n**0.5
+# if(sqr**2 == n):
+#     print(n,"is per sqr")
+# else:
+#     print(n,"is not per sqr")
+
+# def Sum(n):
+#     total = 0
+#     i = 1
+#     while i <= n:
+#         total += i
+#         i += 1
+#     print(total)
+# Sum(5)
+
+# def Vowels(str1):
+#     count=0
+#     Vow = "AEIOUaeiou"
+#     for i in Vow:
+#         if i in str1:
+#             count+=1
+#     print(count)
+# Vowels("aeiouAEIOU")
+
+
+# a = [1,2,3,3,4,4,3,2,1,2,3,2,1]
+# dup = []
+# for i in a:
+#     if i not in dup:
+#         dup.append(i)
+# print(dup)
+
+class Vehicle:
+    def __init__(self,vehicle_no,model,year,vehicle_type):
+        self.vehicle_no=vehicle_no
+        self.model=model
+        self.year=year
+        self.vehicle_type=vehicle_type
+    
+    def vehicle_age(self):
+        pass
+
+    def service_cost(self):
+        pass
+
+    def display(self):
+        pass
 
 
 
